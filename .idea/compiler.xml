@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="xhzb-common" />
+        <module name="xhzb-system" />
+        <module name="xhzb-framework" />
+        <module name="xhzb-quartz" />
+        <module name="xhzb-admin" />
+        <module name="xhzb-generator" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="xhzb" options="-parameters" />
+      <module name="xhzb-admin" options="-parameters" />
+      <module name="xhzb-common" options="-parameters" />
+      <module name="xhzb-framework" options="-parameters" />
+      <module name="xhzb-generator" options="-parameters" />
+      <module name="xhzb-quartz" options="-parameters" />
+      <module name="xhzb-system" options="-parameters" />
+    </option>
+  </component>
+</project>
